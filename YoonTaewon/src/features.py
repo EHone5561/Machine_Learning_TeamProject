@@ -13,18 +13,18 @@ import numpy as np
 import pandas as pd
 
 from .kinematics import forward_kinematics
-from .load import ARM_JOINTS, FPS, Episode, grip_signal
+from .load import ARM_JOINTS, Episode, grip_signal
 
-WIN = int(0.5 * FPS)  # 놓기/잡기 전후 0.5초 창
+# 기록 속도가 에피소드마다 다르므로(real 30fps, sim 약 9.3fps) 창 길이·미분은 ep.fps로 계산한다.
 
 
 def _clip(i: int, n: int) -> int:
     return int(min(max(i, 0), n - 1))
 
 
-def _speed(p: np.ndarray) -> np.ndarray:
+def _speed(p: np.ndarray, fps: float) -> np.ndarray:
     """(T, 3) 위치 → (T,) 속력 [m/s]. 길이 유지를 위해 앞에 0을 붙인다."""
-    v = np.linalg.norm(np.diff(p, axis=0), axis=1) * FPS
+    v = np.linalg.norm(np.diff(p, axis=0), axis=1) * fps
     return np.concatenate([[0.0], v])
 
 
@@ -46,13 +46,16 @@ def _window(x: np.ndarray, a: int, b: int) -> np.ndarray:
 def handcrafted_features(ep: Episode) -> dict[str, float]:
     ph = ep.phases
     n, g0, g1 = ep.n, ph.grasp, ph.release
-    s = ep.arr("state", "l", ARM_JOINTS)
-    a = ep.arr("action", "l", ARM_JOINTS)
-    grip = grip_signal(ep.df, "l")
-    fk = forward_kinematics(s, "l")
+    FPS = ep.fps
+    WIN = max(1, int(0.5 * FPS))    # 놓기/잡기 전후 0.5초 창
+    NEAR = max(1, round(0.1 * FPS))  # 놓는 순간 ±0.1초
+    s = ep.arr("state", None, ARM_JOINTS)   # 작업하는 팔 (real 왼팔, sim 오른팔)
+    a = ep.arr("action", None, ARM_JOINTS)
+    grip = grip_signal(ep.df, ep.arm)
+    fk = forward_kinematics(s, ep.arm)
     P = fk["P"]
     hand_axis_z = fk["R"][:, 2, 2]  # 손 축(z)의 수직 성분 → 손목 기울기
-    spd = _speed(P)
+    spd = _speed(P, FPS)
     acc = np.concatenate([[0.0], np.diff(spd) * FPS])
     jerk = np.abs(np.diff(acc)) * FPS
     f: dict[str, float] = {}
@@ -73,8 +76,6 @@ def handcrafted_features(ep: Episode) -> dict[str, float]:
     f["grip_hold_std"] = grip[ph.hold].std()
     f["grip_close_speed"] = dg.max()
     f["grip_open_speed"] = -dg.min()
-    for j in ["hand_thumb_y", "hand_thumb_p"]:
-        f[f"{j}_hold"] = ep.df[f"state.l_{j}"].to_numpy()[ph.hold].mean()
 
     # --- 잡는/놓는 순간의 관절 자세 ---
     for j, name in enumerate(ARM_JOINTS):
@@ -96,7 +97,7 @@ def handcrafted_features(ep: Episode) -> dict[str, float]:
     f["speed_mean"] = spd.mean()
     f["speed_max_hold"] = spd[ph.hold].max()
     f["speed_pre_release"] = _window(spd, g1 - WIN, g1).mean()
-    f["speed_at_release"] = _window(spd, g1 - 3, g1 + 3).mean()
+    f["speed_at_release"] = _window(spd, g1 - NEAR, g1 + NEAR).mean()
     f["speed_post_release"] = _window(spd, g1, g1 + WIN).mean()
     f["vz_pre_release"] = np.diff(_window(P[:, 2], g1 - WIN, g1)).mean() * FPS if g1 > 1 else 0.0
     f["speed_pre_grasp"] = _window(spd, g0 - WIN, g0).mean()
@@ -117,11 +118,11 @@ def handcrafted_features(ep: Episode) -> dict[str, float]:
     f["track_err_max"] = err.max()
     f["track_err_hold"] = err[ph.hold].mean()
     f["track_err_release"] = _window(err, g1 - WIN, g1 + WIN).mean()
-    f["grip_track_err_hold"] = np.abs(grip - grip_signal(ep.df, "l", "action"))[ph.hold].mean()
+    f["grip_track_err_hold"] = np.abs(grip - grip_signal(ep.df, ep.arm, "action"))[ph.hold].mean()
 
-    # --- 오른팔 (거의 안 움직여야 정상) ---
-    r = ep.arr("state", "r", ARM_JOINTS)
-    f["right_arm_motion"] = np.ptp(r, axis=0).mean()
+    # --- 쉬는 팔 (거의 안 움직여야 정상) ---
+    r = ep.arr("state", ep.idle_arm, ARM_JOINTS)
+    f["idle_arm_motion"] = np.ptp(r, axis=0).mean()
     return {k: float(v) for k, v in f.items()}
 
 
@@ -134,9 +135,9 @@ def _resample(x: np.ndarray, a: int, b: int, m: int) -> np.ndarray:
 
 
 def trajectory_features(ep: Episode, m: tuple[int, int, int] = (20, 20, 20)) -> np.ndarray:
-    """단계별(다가가기/잡고 옮기기/놓은 뒤)로 길이를 맞춘 왼팔 7관절 + 쥠 궤적을 이어 붙인 벡터."""
+    """단계별(다가가기/잡고 옮기기/놓은 뒤)로 길이를 맞춘 작업하는 팔 7관절 + 쥠 궤적을 이어 붙인 벡터."""
     ph = ep.phases
-    x = np.column_stack([ep.arr("state", "l", ARM_JOINTS), grip_signal(ep.df, "l")])
+    x = np.column_stack([ep.arr("state", None, ARM_JOINTS), grip_signal(ep.df, ep.arm)])
     parts = [
         _resample(x, 0, ph.grasp, m[0]),
         _resample(x, ph.grasp, ph.release, m[1]),

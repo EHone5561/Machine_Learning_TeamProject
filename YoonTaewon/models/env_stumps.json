@@ -1,0 +1,14 @@
+{
+ "grip_range_max": {
+  "threshold": 1.3190530382966563,
+  "real_if_le": false
+ },
+ "track_err": {
+  "threshold": 0.020430580000000004,
+  "real_if_le": true
+ },
+ "jitter": {
+  "threshold": 0.0012523946123655402,
+  "real_if_le": false
+ }
+}
