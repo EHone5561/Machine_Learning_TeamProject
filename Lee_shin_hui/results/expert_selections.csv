@@ -1,0 +1,558 @@
+﻿protocol,seed,fold,model,domain,expert,weight,threshold,coordination_pairs
+holdout,42,1,compact,real,compact,1.0,0.5,
+holdout,42,1,compact,sim,compact,1.0,0.5,
+holdout,42,1,coordination,real,compact,1.0,0.5,
+holdout,42,1,coordination,sim,compact,0.5,0.5,
+holdout,42,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+holdout,42,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+holdout,42,1,adaptive,real,compact,0.5,0.5,
+holdout,42,1,adaptive,real,grasp_svm,0.5,0.5,
+holdout,42,1,adaptive,sim,compact,0.5,0.47,
+holdout,42,1,adaptive,sim,coord10,0.25,0.47,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+holdout,42,1,adaptive,sim,coord10_flexible,0.25,0.47,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,1,compact,real,compact,1.0,0.5,
+repeated,42,1,compact,sim,compact,1.0,0.5,
+repeated,42,1,coordination,real,compact,1.0,0.5,
+repeated,42,1,coordination,sim,compact,0.5,0.5,
+repeated,42,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,1,adaptive,real,compact,0.25,0.56,
+repeated,42,1,adaptive,real,grasp_svm,0.75,0.56,
+repeated,42,1,adaptive,sim,compact,0.75,0.5,
+repeated,42,1,adaptive,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,2,compact,real,compact,1.0,0.5,
+repeated,42,2,compact,sim,compact,1.0,0.5,
+repeated,42,2,coordination,real,compact,1.0,0.5,
+repeated,42,2,coordination,sim,compact,0.5,0.5,
+repeated,42,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,2,adaptive,real,compact,0.5,0.5,
+repeated,42,2,adaptive,real,grasp_svm,0.25,0.5,
+repeated,42,2,adaptive,real,combined_ridge,0.25,0.5,
+repeated,42,2,adaptive,sim,compact,0.75,0.5,
+repeated,42,2,adaptive,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,3,compact,real,compact,1.0,0.5,
+repeated,42,3,compact,sim,compact,1.0,0.5,
+repeated,42,3,coordination,real,compact,1.0,0.5,
+repeated,42,3,coordination,sim,compact,0.5,0.5,
+repeated,42,3,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,3,adaptive,real,compact,1.0,0.47,
+repeated,42,3,adaptive,sim,compact,0.5,0.47,
+repeated,42,3,adaptive,sim,coord21,0.25,0.47,
+repeated,42,3,adaptive,sim,coord10_flexible,0.25,0.47,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,4,compact,real,compact,1.0,0.5,
+repeated,42,4,compact,sim,compact,1.0,0.5,
+repeated,42,4,coordination,real,compact,1.0,0.5,
+repeated,42,4,coordination,sim,compact,0.5,0.5,
+repeated,42,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,4,adaptive,real,compact,0.75,0.53,
+repeated,42,4,adaptive,real,grasp_svm,0.25,0.53,
+repeated,42,4,adaptive,sim,compact,0.75,0.47,
+repeated,42,4,adaptive,sim,coord10_flexible,0.25,0.47,sh_p × el_p | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,5,compact,real,compact,1.0,0.5,
+repeated,42,5,compact,sim,compact,1.0,0.5,
+repeated,42,5,coordination,real,compact,1.0,0.5,
+repeated,42,5,coordination,sim,compact,0.5,0.5,
+repeated,42,5,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,42,5,adaptive,real,compact,1.0,0.47,
+repeated,42,5,adaptive,sim,compact,1.0,0.47,
+repeated,52,1,compact,real,compact,1.0,0.5,
+repeated,52,1,compact,sim,compact,1.0,0.5,
+repeated,52,1,coordination,real,compact,1.0,0.5,
+repeated,52,1,coordination,sim,compact,0.5,0.5,
+repeated,52,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,1,adaptive,real,compact,1.0,0.44,
+repeated,52,1,adaptive,sim,compact,0.5,0.5,
+repeated,52,1,adaptive,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,1,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,2,compact,real,compact,1.0,0.5,
+repeated,52,2,compact,sim,compact,1.0,0.5,
+repeated,52,2,coordination,real,compact,1.0,0.5,
+repeated,52,2,coordination,sim,compact,0.5,0.5,
+repeated,52,2,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,2,adaptive,real,compact,0.5,0.53,
+repeated,52,2,adaptive,real,grasp_svm,0.25,0.53,
+repeated,52,2,adaptive,real,combined_sparse,0.25,0.53,
+repeated,52,2,adaptive,sim,compact,0.75,0.5,
+repeated,52,2,adaptive,sim,phase_coord,0.25,0.5,
+repeated,52,3,compact,real,compact,1.0,0.5,
+repeated,52,3,compact,sim,compact,1.0,0.5,
+repeated,52,3,coordination,real,compact,1.0,0.5,
+repeated,52,3,coordination,sim,compact,0.5,0.5,
+repeated,52,3,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_r | sh_y × wr_y | sh_y × wr_p | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_r | sh_y × wr_y | sh_y × wr_p | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,3,adaptive,real,compact,0.25,0.5,
+repeated,52,3,adaptive,real,grasp_svm,0.75,0.5,
+repeated,52,3,adaptive,sim,compact,0.5,0.44,
+repeated,52,3,adaptive,sim,coord10,0.5,0.44,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_r | sh_y × wr_y | sh_y × wr_p | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,4,compact,real,compact,1.0,0.5,
+repeated,52,4,compact,sim,compact,1.0,0.5,
+repeated,52,4,coordination,real,compact,1.0,0.5,
+repeated,52,4,coordination,sim,compact,0.5,0.5,
+repeated,52,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,4,adaptive,real,compact,0.5,0.53,
+repeated,52,4,adaptive,real,grasp_svm,0.5,0.53,
+repeated,52,4,adaptive,sim,compact,0.5,0.47,
+repeated,52,4,adaptive,sim,coord21,0.5,0.47,
+repeated,52,5,compact,real,compact,1.0,0.5,
+repeated,52,5,compact,sim,compact,1.0,0.5,
+repeated,52,5,coordination,real,compact,1.0,0.5,
+repeated,52,5,coordination,sim,compact,0.5,0.5,
+repeated,52,5,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,5,adaptive,real,compact,0.25,0.53,
+repeated,52,5,adaptive,real,combined_ridge,0.75,0.53,
+repeated,52,5,adaptive,sim,compact,0.5,0.47,
+repeated,52,5,adaptive,sim,coord10_flexible,0.25,0.47,sh_p × sh_y | sh_p × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,52,5,adaptive,sim,phase_coord,0.25,0.47,
+repeated,2026,1,compact,real,compact,1.0,0.5,
+repeated,2026,1,compact,sim,compact,1.0,0.5,
+repeated,2026,1,coordination,real,compact,1.0,0.5,
+repeated,2026,1,coordination,sim,compact,0.5,0.5,
+repeated,2026,1,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,1,adaptive,real,compact,0.5,0.53,
+repeated,2026,1,adaptive,real,grasp_svm,0.5,0.53,
+repeated,2026,1,adaptive,sim,compact,0.5,0.47,
+repeated,2026,1,adaptive,sim,coord10,0.25,0.47,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,1,adaptive,sim,phase_coord,0.25,0.47,
+repeated,2026,2,compact,real,compact,1.0,0.5,
+repeated,2026,2,compact,sim,compact,1.0,0.5,
+repeated,2026,2,coordination,real,compact,1.0,0.5,
+repeated,2026,2,coordination,sim,compact,0.5,0.5,
+repeated,2026,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,2,adaptive,real,compact,0.75,0.53,
+repeated,2026,2,adaptive,real,behavior_qda,0.25,0.53,
+repeated,2026,2,adaptive,sim,compact,0.75,0.47,
+repeated,2026,2,adaptive,sim,coord10_flexible,0.25,0.47,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,3,compact,real,compact,1.0,0.5,
+repeated,2026,3,compact,sim,compact,1.0,0.5,
+repeated,2026,3,coordination,real,compact,1.0,0.5,
+repeated,2026,3,coordination,sim,compact,0.5,0.5,
+repeated,2026,3,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,3,adaptive,real,compact,0.75,0.5,
+repeated,2026,3,adaptive,real,combined_ridge,0.25,0.5,
+repeated,2026,3,adaptive,sim,compact,0.5,0.5,
+repeated,2026,3,adaptive,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,3,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,4,compact,real,compact,1.0,0.5,
+repeated,2026,4,compact,sim,compact,1.0,0.5,
+repeated,2026,4,coordination,real,compact,1.0,0.5,
+repeated,2026,4,coordination,sim,compact,0.5,0.5,
+repeated,2026,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,4,adaptive,real,compact,0.5,0.56,
+repeated,2026,4,adaptive,real,grasp_svm,0.25,0.56,
+repeated,2026,4,adaptive,real,combined_ridge,0.25,0.56,
+repeated,2026,4,adaptive,sim,compact,0.5,0.5,
+repeated,2026,4,adaptive,sim,coord10_flexible,0.5,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,5,compact,real,compact,1.0,0.5,
+repeated,2026,5,compact,sim,compact,1.0,0.5,
+repeated,2026,5,coordination,real,compact,1.0,0.5,
+repeated,2026,5,coordination,sim,compact,0.5,0.5,
+repeated,2026,5,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,2026,5,adaptive,real,compact,1.0,0.5,
+repeated,2026,5,adaptive,sim,compact,1.0,0.5,
+repeated,102,1,compact,real,compact,1.0,0.5,
+repeated,102,1,compact,sim,compact,1.0,0.5,
+repeated,102,1,coordination,real,compact,1.0,0.5,
+repeated,102,1,coordination,sim,compact,0.5,0.5,
+repeated,102,1,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × sh_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × sh_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,1,adaptive,real,compact,0.5,0.53,
+repeated,102,1,adaptive,real,grasp_svm,0.5,0.53,
+repeated,102,1,adaptive,sim,compact,0.5,0.5,
+repeated,102,1,adaptive,sim,coord10_flexible,0.5,0.5,sh_p × sh_y | sh_p × el_p | sh_r × sh_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,2,compact,real,compact,1.0,0.5,
+repeated,102,2,compact,sim,compact,1.0,0.5,
+repeated,102,2,coordination,real,compact,1.0,0.5,
+repeated,102,2,coordination,sim,compact,0.5,0.5,
+repeated,102,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,2,adaptive,real,compact,1.0,0.47,
+repeated,102,2,adaptive,sim,compact,0.25,0.44,
+repeated,102,2,adaptive,sim,coord21,0.75,0.44,
+repeated,102,3,compact,real,compact,1.0,0.5,
+repeated,102,3,compact,sim,compact,1.0,0.5,
+repeated,102,3,coordination,real,compact,1.0,0.5,
+repeated,102,3,coordination,sim,compact,0.5,0.5,
+repeated,102,3,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,3,adaptive,real,compact,0.5,0.53,
+repeated,102,3,adaptive,real,grasp_svm,0.5,0.53,
+repeated,102,3,adaptive,sim,compact,0.5,0.47,
+repeated,102,3,adaptive,sim,coord10_flexible,0.5,0.47,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,4,compact,real,compact,1.0,0.5,
+repeated,102,4,compact,sim,compact,1.0,0.5,
+repeated,102,4,coordination,real,compact,1.0,0.5,
+repeated,102,4,coordination,sim,compact,0.5,0.5,
+repeated,102,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,102,4,adaptive,real,compact,0.5,0.5,
+repeated,102,4,adaptive,real,combined_ridge,0.5,0.5,
+repeated,102,4,adaptive,sim,compact,0.5,0.53,
+repeated,102,4,adaptive,sim,coord21,0.5,0.53,
+repeated,102,5,compact,real,compact,1.0,0.5,
+repeated,102,5,compact,sim,compact,1.0,0.5,
+repeated,102,5,coordination,real,compact,1.0,0.5,
+repeated,102,5,coordination,sim,compact,0.5,0.5,
+repeated,102,5,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r | wr_p × wr_r
+repeated,102,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r | wr_p × wr_r
+repeated,102,5,adaptive,real,compact,0.75,0.47,
+repeated,102,5,adaptive,real,grasp_svm,0.25,0.47,
+repeated,102,5,adaptive,sim,compact,0.5,0.47,
+repeated,102,5,adaptive,sim,coord10_flexible,0.25,0.47,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r | wr_p × wr_r
+repeated,102,5,adaptive,sim,phase_coord,0.25,0.47,
+repeated,701,1,compact,real,compact,1.0,0.5,
+repeated,701,1,compact,sim,compact,1.0,0.5,
+repeated,701,1,coordination,real,compact,1.0,0.5,
+repeated,701,1,coordination,sim,compact,0.5,0.5,
+repeated,701,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,1,adaptive,real,compact,0.5,0.5,
+repeated,701,1,adaptive,real,grasp_svm,0.25,0.5,
+repeated,701,1,adaptive,real,combined_ridge,0.25,0.5,
+repeated,701,1,adaptive,sim,compact,0.25,0.47,
+repeated,701,1,adaptive,sim,coord21,0.75,0.47,
+repeated,701,2,compact,real,compact,1.0,0.5,
+repeated,701,2,compact,sim,compact,1.0,0.5,
+repeated,701,2,coordination,real,compact,1.0,0.5,
+repeated,701,2,coordination,sim,compact,0.5,0.5,
+repeated,701,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_p × wr_r | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_p × wr_r | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,2,adaptive,real,compact,1.0,0.5,
+repeated,701,2,adaptive,sim,compact,0.75,0.47,
+repeated,701,2,adaptive,sim,coord21,0.25,0.47,
+repeated,701,3,compact,real,compact,1.0,0.5,
+repeated,701,3,compact,sim,compact,1.0,0.5,
+repeated,701,3,coordination,real,compact,1.0,0.5,
+repeated,701,3,coordination,sim,compact,0.5,0.5,
+repeated,701,3,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,3,adaptive,real,compact,0.25,0.5,
+repeated,701,3,adaptive,real,grasp_svm,0.75,0.5,
+repeated,701,3,adaptive,sim,compact,0.25,0.5,
+repeated,701,3,adaptive,sim,coord10,0.75,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,4,compact,real,compact,1.0,0.5,
+repeated,701,4,compact,sim,compact,1.0,0.5,
+repeated,701,4,coordination,real,compact,1.0,0.5,
+repeated,701,4,coordination,sim,compact,0.5,0.5,
+repeated,701,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,4,adaptive,real,compact,0.5,0.56,
+repeated,701,4,adaptive,real,grasp_svm,0.25,0.56,
+repeated,701,4,adaptive,real,combined_ridge,0.25,0.56,
+repeated,701,4,adaptive,sim,compact,0.5,0.5,
+repeated,701,4,adaptive,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,4,adaptive,sim,phase_coord,0.25,0.5,
+repeated,701,5,compact,real,compact,1.0,0.5,
+repeated,701,5,compact,sim,compact,1.0,0.5,
+repeated,701,5,coordination,real,compact,1.0,0.5,
+repeated,701,5,coordination,sim,compact,0.5,0.5,
+repeated,701,5,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,701,5,adaptive,real,compact,1.0,0.5,
+repeated,701,5,adaptive,sim,compact,0.5,0.44,
+repeated,701,5,adaptive,sim,coord10,0.5,0.44,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,1,compact,real,compact,1.0,0.5,
+repeated,43,1,compact,sim,compact,1.0,0.5,
+repeated,43,1,coordination,real,compact,1.0,0.5,
+repeated,43,1,coordination,sim,compact,0.5,0.5,
+repeated,43,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,1,adaptive,real,compact,0.5,0.47,
+repeated,43,1,adaptive,real,grasp_svm,0.5,0.47,
+repeated,43,1,adaptive,sim,compact,0.5,0.5,
+repeated,43,1,adaptive,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,1,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,2,compact,real,compact,1.0,0.5,
+repeated,43,2,compact,sim,compact,1.0,0.5,
+repeated,43,2,coordination,real,compact,1.0,0.5,
+repeated,43,2,coordination,sim,compact,0.5,0.5,
+repeated,43,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,2,adaptive,real,compact,0.5,0.56,
+repeated,43,2,adaptive,real,combined_ridge,0.5,0.56,
+repeated,43,2,adaptive,sim,compact,1.0,0.47,
+repeated,43,3,compact,real,compact,1.0,0.5,
+repeated,43,3,compact,sim,compact,1.0,0.5,
+repeated,43,3,coordination,real,compact,1.0,0.5,
+repeated,43,3,coordination,sim,compact,0.5,0.5,
+repeated,43,3,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,3,adaptive,real,compact,0.5,0.5,
+repeated,43,3,adaptive,real,grasp_svm,0.5,0.5,
+repeated,43,3,adaptive,sim,compact,0.5,0.47,
+repeated,43,3,adaptive,sim,coord21,0.5,0.47,
+repeated,43,4,compact,real,compact,1.0,0.5,
+repeated,43,4,compact,sim,compact,1.0,0.5,
+repeated,43,4,coordination,real,compact,1.0,0.5,
+repeated,43,4,coordination,sim,compact,0.5,0.5,
+repeated,43,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,4,adaptive,real,compact,0.75,0.5,
+repeated,43,4,adaptive,real,grasp_svm,0.25,0.5,
+repeated,43,4,adaptive,sim,compact,0.75,0.5,
+repeated,43,4,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,5,compact,real,compact,1.0,0.5,
+repeated,43,5,compact,sim,compact,1.0,0.5,
+repeated,43,5,coordination,real,compact,1.0,0.5,
+repeated,43,5,coordination,sim,compact,0.5,0.5,
+repeated,43,5,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × sh_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × sh_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,43,5,adaptive,real,compact,0.75,0.5,
+repeated,43,5,adaptive,real,combined_sparse,0.25,0.5,
+repeated,43,5,adaptive,sim,compact,0.25,0.47,
+repeated,43,5,adaptive,sim,coord21,0.75,0.47,
+repeated,57,1,compact,real,compact,1.0,0.5,
+repeated,57,1,compact,sim,compact,1.0,0.5,
+repeated,57,1,coordination,real,compact,1.0,0.5,
+repeated,57,1,coordination,sim,compact,0.5,0.5,
+repeated,57,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,1,adaptive,real,compact,1.0,0.5,
+repeated,57,1,adaptive,sim,compact,0.25,0.5,
+repeated,57,1,adaptive,sim,coord10,0.75,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,2,compact,real,compact,1.0,0.5,
+repeated,57,2,compact,sim,compact,1.0,0.5,
+repeated,57,2,coordination,real,compact,1.0,0.5,
+repeated,57,2,coordination,sim,compact,0.5,0.5,
+repeated,57,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,2,adaptive,real,compact,0.5,0.53,
+repeated,57,2,adaptive,real,grasp_svm,0.5,0.53,
+repeated,57,2,adaptive,sim,compact,0.75,0.5,
+repeated,57,2,adaptive,sim,coord21,0.25,0.5,
+repeated,57,3,compact,real,compact,1.0,0.5,
+repeated,57,3,compact,sim,compact,1.0,0.5,
+repeated,57,3,coordination,real,compact,1.0,0.5,
+repeated,57,3,coordination,sim,compact,0.5,0.5,
+repeated,57,3,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,3,adaptive,real,compact,0.25,0.56,
+repeated,57,3,adaptive,real,combined_ridge,0.75,0.56,
+repeated,57,3,adaptive,sim,compact,0.5,0.5,
+repeated,57,3,adaptive,sim,coord21,0.25,0.5,
+repeated,57,3,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,4,compact,real,compact,1.0,0.5,
+repeated,57,4,compact,sim,compact,1.0,0.5,
+repeated,57,4,coordination,real,compact,1.0,0.5,
+repeated,57,4,coordination,sim,compact,0.5,0.5,
+repeated,57,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,4,adaptive,real,compact,1.0,0.5,
+repeated,57,4,adaptive,sim,compact,0.5,0.47,
+repeated,57,4,adaptive,sim,coord21,0.25,0.47,
+repeated,57,4,adaptive,sim,coord10,0.25,0.47,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,5,compact,real,compact,1.0,0.5,
+repeated,57,5,compact,sim,compact,1.0,0.5,
+repeated,57,5,coordination,real,compact,1.0,0.5,
+repeated,57,5,coordination,sim,compact,0.5,0.5,
+repeated,57,5,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × sh_y | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × sh_y | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,57,5,adaptive,real,compact,1.0,0.5,
+repeated,57,5,adaptive,sim,compact,1.0,0.5,
+repeated,86,1,compact,real,compact,1.0,0.5,
+repeated,86,1,compact,sim,compact,1.0,0.5,
+repeated,86,1,coordination,real,compact,1.0,0.5,
+repeated,86,1,coordination,sim,compact,0.5,0.5,
+repeated,86,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,1,adaptive,real,compact,0.5,0.53,
+repeated,86,1,adaptive,real,grasp_svm,0.5,0.53,
+repeated,86,1,adaptive,sim,compact,0.5,0.44,
+repeated,86,1,adaptive,sim,coord10,0.5,0.44,sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,2,compact,real,compact,1.0,0.5,
+repeated,86,2,compact,sim,compact,1.0,0.5,
+repeated,86,2,coordination,real,compact,1.0,0.5,
+repeated,86,2,coordination,sim,compact,0.5,0.5,
+repeated,86,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,2,adaptive,real,compact,0.25,0.53,
+repeated,86,2,adaptive,real,grasp_svm,0.75,0.53,
+repeated,86,2,adaptive,sim,compact,0.5,0.5,
+repeated,86,2,adaptive,sim,coord21,0.5,0.5,
+repeated,86,3,compact,real,compact,1.0,0.5,
+repeated,86,3,compact,sim,compact,1.0,0.5,
+repeated,86,3,coordination,real,compact,1.0,0.5,
+repeated,86,3,coordination,sim,compact,0.5,0.5,
+repeated,86,3,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,3,adaptive,real,compact,1.0,0.47,
+repeated,86,3,adaptive,sim,compact,0.5,0.47,
+repeated,86,3,adaptive,sim,coord21,0.5,0.47,
+repeated,86,4,compact,real,compact,1.0,0.5,
+repeated,86,4,compact,sim,compact,1.0,0.5,
+repeated,86,4,coordination,real,compact,1.0,0.5,
+repeated,86,4,coordination,sim,compact,0.5,0.5,
+repeated,86,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,4,adaptive,real,compact,1.0,0.5,
+repeated,86,4,adaptive,sim,compact,0.25,0.47,
+repeated,86,4,adaptive,sim,coord21,0.75,0.47,
+repeated,86,5,compact,real,compact,1.0,0.5,
+repeated,86,5,compact,sim,compact,1.0,0.5,
+repeated,86,5,coordination,real,compact,1.0,0.5,
+repeated,86,5,coordination,sim,compact,0.5,0.5,
+repeated,86,5,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,86,5,adaptive,real,compact,0.75,0.53,
+repeated,86,5,adaptive,real,combined_sparse,0.25,0.53,
+repeated,86,5,adaptive,sim,compact,0.75,0.5,
+repeated,86,5,adaptive,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,1,compact,real,compact,1.0,0.5,
+repeated,110,1,compact,sim,compact,1.0,0.5,
+repeated,110,1,coordination,real,compact,1.0,0.5,
+repeated,110,1,coordination,sim,compact,0.5,0.5,
+repeated,110,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_p × wr_r | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_p × wr_r | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,1,adaptive,real,compact,0.75,0.5,
+repeated,110,1,adaptive,real,grasp_svm,0.25,0.5,
+repeated,110,1,adaptive,sim,compact,1.0,0.5,
+repeated,110,2,compact,real,compact,1.0,0.5,
+repeated,110,2,compact,sim,compact,1.0,0.5,
+repeated,110,2,coordination,real,compact,1.0,0.5,
+repeated,110,2,coordination,sim,compact,0.5,0.5,
+repeated,110,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,2,adaptive,real,compact,1.0,0.53,
+repeated,110,2,adaptive,sim,compact,0.5,0.47,
+repeated,110,2,adaptive,sim,coord21,0.25,0.47,
+repeated,110,2,adaptive,sim,coord10,0.25,0.47,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,3,compact,real,compact,1.0,0.5,
+repeated,110,3,compact,sim,compact,1.0,0.5,
+repeated,110,3,coordination,real,compact,1.0,0.5,
+repeated,110,3,coordination,sim,compact,0.5,0.5,
+repeated,110,3,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,3,adaptive,real,compact,0.5,0.5,
+repeated,110,3,adaptive,real,grasp_svm,0.25,0.5,
+repeated,110,3,adaptive,real,combined_ridge,0.25,0.5,
+repeated,110,3,adaptive,sim,compact,0.75,0.5,
+repeated,110,3,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,4,compact,real,compact,1.0,0.5,
+repeated,110,4,compact,sim,compact,1.0,0.5,
+repeated,110,4,coordination,real,compact,1.0,0.5,
+repeated,110,4,coordination,sim,compact,0.5,0.5,
+repeated,110,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,4,adaptive,real,compact,0.5,0.56,
+repeated,110,4,adaptive,real,grasp_svm,0.25,0.56,
+repeated,110,4,adaptive,real,combined_ridge,0.25,0.56,
+repeated,110,4,adaptive,sim,compact,0.5,0.5,
+repeated,110,4,adaptive,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,4,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,5,compact,real,compact,1.0,0.5,
+repeated,110,5,compact,sim,compact,1.0,0.5,
+repeated,110,5,coordination,real,compact,1.0,0.5,
+repeated,110,5,coordination,sim,compact,0.5,0.5,
+repeated,110,5,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,110,5,adaptive,real,compact,0.75,0.5,
+repeated,110,5,adaptive,real,grasp_svm,0.25,0.5,
+repeated,110,5,adaptive,sim,compact,0.5,0.44,
+repeated,110,5,adaptive,sim,phase_coord,0.5,0.44,
+repeated,160,1,compact,real,compact,1.0,0.5,
+repeated,160,1,compact,sim,compact,1.0,0.5,
+repeated,160,1,coordination,real,compact,1.0,0.5,
+repeated,160,1,coordination,sim,compact,0.5,0.5,
+repeated,160,1,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,1,adaptive,real,compact,1.0,0.47,
+repeated,160,1,adaptive,sim,compact,0.5,0.5,
+repeated,160,1,adaptive,sim,coord21,0.25,0.5,
+repeated,160,1,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,2,compact,real,compact,1.0,0.5,
+repeated,160,2,compact,sim,compact,1.0,0.5,
+repeated,160,2,coordination,real,compact,1.0,0.5,
+repeated,160,2,coordination,sim,compact,0.5,0.5,
+repeated,160,2,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,2,adaptive,real,compact,0.25,0.56,
+repeated,160,2,adaptive,real,grasp_svm,0.75,0.56,
+repeated,160,2,adaptive,sim,compact,0.5,0.44,
+repeated,160,2,adaptive,sim,coord10,0.25,0.44,sh_p × sh_y | sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,2,adaptive,sim,phase_coord,0.25,0.44,
+repeated,160,3,compact,real,compact,1.0,0.5,
+repeated,160,3,compact,sim,compact,1.0,0.5,
+repeated,160,3,coordination,real,compact,1.0,0.5,
+repeated,160,3,coordination,sim,compact,0.5,0.5,
+repeated,160,3,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,3,adaptive,real,compact,0.5,0.53,
+repeated,160,3,adaptive,real,grasp_svm,0.25,0.53,
+repeated,160,3,adaptive,real,behavior_qda,0.25,0.53,
+repeated,160,3,adaptive,sim,compact,0.5,0.47,
+repeated,160,3,adaptive,sim,coord21,0.25,0.47,
+repeated,160,3,adaptive,sim,coord10,0.25,0.47,sh_p × el_p | sh_p × wr_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,4,compact,real,compact,1.0,0.5,
+repeated,160,4,compact,sim,compact,1.0,0.5,
+repeated,160,4,coordination,real,compact,1.0,0.5,
+repeated,160,4,coordination,sim,compact,0.5,0.5,
+repeated,160,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,4,adaptive,real,compact,0.5,0.56,
+repeated,160,4,adaptive,real,grasp_svm,0.25,0.56,
+repeated,160,4,adaptive,real,behavior_qda,0.25,0.56,
+repeated,160,4,adaptive,sim,compact,0.5,0.47,
+repeated,160,4,adaptive,sim,coord10,0.25,0.47,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,4,adaptive,sim,coord10_flexible,0.25,0.47,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,5,compact,real,compact,1.0,0.5,
+repeated,160,5,compact,sim,compact,1.0,0.5,
+repeated,160,5,coordination,real,compact,1.0,0.5,
+repeated,160,5,coordination,sim,compact,0.5,0.5,
+repeated,160,5,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,5,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,5,adaptive,real,compact,1.0,0.5,
+repeated,160,5,adaptive,sim,compact,0.5,0.47,
+repeated,160,5,adaptive,sim,coord10,0.25,0.47,sh_p × el_p | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+repeated,160,5,adaptive,sim,phase_coord,0.25,0.47,
+ordered,42,1,compact,real,compact,1.0,0.5,
+ordered,42,1,compact,sim,compact,1.0,0.5,
+ordered,42,1,coordination,real,compact,1.0,0.5,
+ordered,42,1,coordination,sim,compact,0.5,0.5,
+ordered,42,1,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,1,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_y | sh_p × wr_p | sh_r × el_p | sh_r × wr_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,1,adaptive,real,compact,0.5,0.53,
+ordered,42,1,adaptive,real,grasp_svm,0.25,0.53,
+ordered,42,1,adaptive,real,combined_ridge,0.25,0.53,
+ordered,42,1,adaptive,sim,compact,0.25,0.44,
+ordered,42,1,adaptive,sim,coord21,0.75,0.44,
+ordered,42,2,compact,real,compact,1.0,0.5,
+ordered,42,2,compact,sim,compact,1.0,0.5,
+ordered,42,2,coordination,real,compact,1.0,0.5,
+ordered,42,2,coordination,sim,compact,0.5,0.5,
+ordered,42,2,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,2,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,2,adaptive,real,compact,1.0,0.5,
+ordered,42,2,adaptive,sim,compact,0.75,0.5,
+ordered,42,2,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_p × wr_p | sh_r × wr_p | sh_r × wr_r | sh_y × el_p | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,3,compact,real,compact,1.0,0.5,
+ordered,42,3,compact,sim,compact,1.0,0.5,
+ordered,42,3,coordination,real,compact,1.0,0.5,
+ordered,42,3,coordination,sim,compact,0.5,0.5,
+ordered,42,3,coordination,sim,coord10,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,3,coordination,sim,coord10_flexible,0.25,0.5,sh_p × sh_y | sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,3,adaptive,real,compact,0.75,0.5,
+ordered,42,3,adaptive,real,combined_sparse,0.25,0.5,
+ordered,42,3,adaptive,sim,compact,0.75,0.44,
+ordered,42,3,adaptive,sim,coord10,0.25,0.44,sh_p × sh_y | sh_p × el_p | sh_p × wr_y | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,4,compact,real,compact,1.0,0.5,
+ordered,42,4,compact,sim,compact,1.0,0.5,
+ordered,42,4,coordination,real,compact,1.0,0.5,
+ordered,42,4,coordination,sim,compact,0.5,0.5,
+ordered,42,4,coordination,sim,coord10,0.25,0.5,sh_p × el_p | sh_r × sh_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,4,coordination,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_r × sh_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
+ordered,42,4,adaptive,real,compact,0.75,0.47,
+ordered,42,4,adaptive,real,grasp_svm,0.25,0.47,
+ordered,42,4,adaptive,sim,compact,0.75,0.5,
+ordered,42,4,adaptive,sim,coord10_flexible,0.25,0.5,sh_p × el_p | sh_r × sh_y | sh_r × el_p | sh_r × wr_p | sh_r × wr_r | sh_y × wr_y | el_p × wr_p | el_p × wr_r | wr_y × wr_p | wr_y × wr_r
