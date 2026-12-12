@@ -1,0 +1,98 @@
+{
+  "real": {
+    "method": "gmm_diag",
+    "columns": [
+      "transport",
+      "roughness",
+      "release_travel"
+    ],
+    "weight": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean": [
+      0.3282360927983315,
+      0.7810190090522385,
+      0.23103049116651297
+    ],
+    "scale": [
+      0.04443355916386444,
+      0.0730440248675709,
+      0.07361444164251288
+    ],
+    "ids": [
+      "R1",
+      "R2"
+    ],
+    "labels": [
+      "Less direct transport, more irregular motion",
+      "More direct transport, greater near-opening travel"
+    ],
+    "centroids": [
+      [
+        -0.6201276240624707,
+        0.9415223260407856,
+        -0.8061457456211171
+      ],
+      [
+        0.3720765744374808,
+        -0.5649133956244721,
+        0.4836874473726702
+      ]
+    ],
+    "distance95": [
+      2.2499853275795556,
+      2.2391274861951453
+    ],
+    "var_transition": null
+  },
+  "sim": {
+    "method": "kmeans",
+    "columns": [
+      "coordination",
+      "path_length",
+      "tracking"
+    ],
+    "weight": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean": [
+      0.7185878309781707,
+      3.563364907290207,
+      0.21638700351395102
+    ],
+    "scale": [
+      0.08892371711929972,
+      0.8569634199132169,
+      0.03023479623059804
+    ],
+    "ids": [
+      "S1",
+      "S2"
+    ],
+    "labels": [
+      "Shorter paths, less concentrated coordination, lower command agreement",
+      "Longer paths, more concentrated coordination, higher command agreement"
+    ],
+    "centroids": [
+      [
+        -0.43369407341150146,
+        -0.6254425624620442,
+        -0.7545362036881487
+      ],
+      [
+        0.4987481844232288,
+        0.7192589468313528,
+        0.8677166342413724
+      ]
+    ],
+    "distance95": [
+      1.846040528560186,
+      2.356158951991671
+    ],
+    "var_transition": null
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "n": 91,
+  "feature_max_abs_delta": 0,
+  "domain_correct": 91,
+  "raw_converted": {
+    "domain_route": 91,
+    "prediction": 91,
+    "cluster_id": 91
+  },
+  "reflection": {
+    "domain_route": 91,
+    "prediction": 91,
+    "cluster_id": 91
+  },
+  "raw_converted_score_max_delta": 0.0,
+  "reflected_score_max_delta": 0.009319847238065115,
+  "unchanged_cluster": 91,
+  "unchanged_quality_max_delta": 0.0,
+  "unchanged_gate_max_delta": 0.0,
+  "unchanged_real_score_max_delta": 0.0,
+  "full_fit_correct": 75,
+  "full_fit_accuracy": 0.8241758241758241,
+  "scope": "Development full-fit replay and synthetic reflection; not independent test.",
+  "notebooks_executed": [
+    "01_Pipeline.ipynb",
+    "02_Inspection.ipynb"
+  ],
+  "cli_notebook_exact_all_columns": true,
+  "cli_notebook_n": 91,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "windows_exe_built": false,
+  "windows_exe_tested": false
+}

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="754.31952pt" height="451.91952pt" viewBox="0 0 754.31952 451.91952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 451.91952 
+L 754.31952 451.91952 
+L 754.31952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 196.516679 115.710922 
+L 557.802841 115.710922 
+Q 567.272035 115.710922 567.272035 110.74961 
+L 567.272035 76.402061 
+Q 567.272035 71.440748 557.802841 71.440748 
+L 196.516679 71.440748 
+Q 187.047485 71.440748 187.047485 76.402061 
+L 187.047485 110.74961 
+Q 187.047485 115.710922 196.516679 115.710922 
+z
+" clip-path="url(#p21c9961a65)" style="fill: #ffffff; stroke: #243448; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 196.516679 180.589625 
+L 557.802841 180.589625 
+Q 567.272035 180.589625 567.272035 175.628313 
+L 567.272035 141.280764 
+Q 567.272035 136.319452 557.802841 136.319452 
+L 196.516679 136.319452 
+Q 187.047485 136.319452 187.047485 141.280764 
+L 187.047485 175.628313 
+Q 187.047485 180.589625 196.516679 180.589625 
+z
+" clip-path="url(#p21c9961a65)" style="fill: #ffffff; stroke: #243448; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 32.262587 267.221776 
+L 353.486776 267.221776 
+Q 362.955969 267.221776 362.955969 262.260464 
+L 362.955969 211.12078 
+Q 362.955969 206.159467 353.486776 206.159467 
+L 32.262587 206.159467 
+Q 22.793394 206.159467 22.793394 211.12078 
+L 22.793394 262.260464 
+Q 22.793394 267.221776 32.262587 267.221776 
+z
+" clip-path="url(#p21c9961a65)" style="fill: #ffffff; stroke: #285c8f; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 400.832744 267.221776 
+L 722.056933 267.221776 
+Q 731.526126 267.221776 731.526126 262.260464 
+L 731.526126 211.12078 
+Q 731.526126 206.159467 722.056933 206.159467 
+L 400.832744 206.159467 
+Q 391.363551 206.159467 391.363551 211.12078 
+L 391.363551 262.260464 
+Q 391.363551 267.221776 400.832744 267.221776 
+z
+" clip-path="url(#p21c9961a65)" style="fill: #ffffff; stroke: #af641e; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 170.294296 340.114907 
+L 584.025224 340.114907 
+Q 593.494417 340.114907 593.494417 335.153595 
+L 593.494417 291.6467 
+Q 593.494417 286.685387 584.025224 286.685387 
+L 170.294296 286.685387 
+Q 160.825103 286.685387 160.825103 291.6467 
+L 160.825103 335.153595 
+Q 160.825103 340.114907 170.294296 340.114907 
+z
+" clip-path="url(#p21c9961a65)" style="fill: #ffffff; stroke: #243448; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 123.676727 421.785746 
+L 630.642793 421.785746 
+Q 640.111987 421.785746 640.111987 416.824433 
+L 640.111987 365.684749 
+Q 640.111987 360.723437 630.642793 360.723437 
+L 123.676727 360.723437 
+Q 114.207533 360.723437 114.207533 365.684749 
+L 114.207533 416.824433 
+Q 114.207533 421.785746 123.676727 421.785746 
+z
+" clip-path="url(#p21c9961a65)" style="fill: #ffffff; stroke: #18715f; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243448" x="377.15976" y="88.800898" transform="rotate(-0 377.15976 88.800898)">Normalize named CSV channels</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243448" x="377.15976" y="105.218619" transform="rotate(-0 377.15976 105.218619)">Timestamps · bilateral observed and commanded joints</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243448" x="377.15976" y="153.679601" transform="rotate(-0 377.15976 153.679601)">Infer the domain and active arm</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243448" x="377.15976" y="170.097322" transform="rotate(-0 377.15976 170.097322)">Calibrated physical gate g · arm motion and signed chart</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 377.15976 117.330281 
+Q 377.15976 125.514164 377.15976 132.356407 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 379.35976 127.956407 
+L 377.15976 132.356407 
+L 374.95976 127.956407 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #285c8f" x="192.874681" y="231.915685" transform="rotate(-0 192.874681 231.915685)">Real route   g &lt; 0.5</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243448" transform="translate(130.706478 242.933406)">Legacy efficiency and VAR4</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243448" transform="translate(100.261869 253.733406)">Guarded right-arm retry · pooled fallback</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #af641e" x="561.444839" y="231.915685" transform="rotate(-0 561.444839 231.915685)">Sim route   g ≥ 0.5</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243448" transform="translate(449.957339 242.933406)">Centered path, shape, coordination and response</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243448" transform="translate(450.72726 253.733406)">Remove the training source prior for the decision</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 327.853817 180.59581 
+Q 261.836876 193.658706 197.136058 206.461179 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 201.879409 207.765258 
+L 197.136058 206.461179 
+L 201.025332 203.448946 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 426.465703 180.59581 
+Q 492.482644 193.658706 557.183462 206.461179 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 553.294188 203.448946 
+L 557.183462 206.461179 
+L 552.440111 207.765258 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243448" x="377.15976" y="308.62521" transform="rotate(-0 377.15976 308.62521)">Guarded mixture and binary outcome</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243448" transform="translate(244.185463 319.642931)">Continuous weighting · original Sim head on the Real route</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243448" transform="translate(241.770229 330.442931)">Centered replacement on the Sim route · decision cutoff 0.5</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 194.846882 266.769604 
+Q 260.120891 277.066326 324.069646 287.153993 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 320.066192 284.29526 
+L 324.069646 287.153993 
+L 319.380587 288.641516 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 559.472638 266.769604 
+Q 494.198629 277.066326 430.249874 287.153993 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 434.938933 288.641516 
+L 430.249874 287.153993 
+L 434.253328 284.29526 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18715f" x="377.15976" y="386.479654" transform="rotate(-0 377.15976 386.479654)">Motion outputs within the inferred domain</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243448" transform="translate(257.109604 397.497375)">Nearest frozen profile · distance and boundary status</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243448" transform="translate(255.325072 408.297375)">Real joint-path efficiency or Sim command agreement</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 377.15976 341.735477 
+Q 377.15976 350.300306 377.15976 357.523494 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 379.35976 353.123494 
+L 377.15976 357.523494 
+L 374.95976 353.123494 
+" style="fill: none; stroke: #243448; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243448" x="12.96" y="44.320089" transform="rotate(-0 12.96 44.320089)">Frozen Centered-Motion release · one trajectory per decision</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243448" x="23.17896" y="25.877344" transform="rotate(-0 23.17896 25.877344)">ALICE-M1 inference hierarchy</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p21c9961a65">
+   <rect x="12.96" y="57.320089" width="728.39952" height="381.639431"/>
+  </clipPath>
+ </defs>
+</svg>

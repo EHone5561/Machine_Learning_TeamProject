@@ -1,0 +1,42 @@
+Dear students,
+
+This is a notice about the upcoming Demo Day and the final submission deadlines.
+
+1. Submission (code, presentation slides, mentoring report)
+
+Deadline: Monday, Dec 14, 11:59:59 AM KST
+Submit everything on the PBL platform (https://pblplatform.hanyang.ac.kr/page/cms외부 사이트로 연결합니다.), in the "최종과제" (Final Assignment) section.
+Upload your code and presentation slides by this time. 
+Presentation slides: Use the attached template for the cover slide only. The other slides can be in any format.
+The mentoring report is due at the same time.
+The PBL platform does not show a deadline, because deadlines there are set manually and change often. Please go by this notice.
+2. Mentoring report
+
+Each team submits it only once.
+Any week is fine (Week 9, 13, 14, etc.). It just needs to be uploaded to the PBL platform.
+3. Demo Day
+
+Dates: Dec 14 (Mon) and Dec 15 (Tue). There are many teams, so Demo Day runs over two days.
+Format per team:
+Explain your work (within 5 minutes)
+Run your code as a live demo
+Q&A
+About 10 minutes per team, 12 minutes at most
+You may present in Korean or English.
+4. Notes for the project and demo
+
+Trajectory, not video: Your model should analyze the trajectory data. The videos are only a reference to help you set your criteria. In both Real and Sim, the goal is to judge success or failure from the trajectory and score how good it is.
+No fixed thresholds: We do not give success/failure thresholds (e.g., tilt angles). Setting reasonable criteria is part of your grade.
+Same arm specs: The robot arm specs are the same in Real and Sim. Small differences in the simulation should not change whether a motion succeeds.
+Left vs. right arm: In the given data, Real comes from a left-arm operator and Sim from a right-arm operator. Test data is "future" data, so don't assume it follows this pattern, and avoid overfitting to it.
+Test data format: As announced, the test data will use the same format as the 2nd dataset. Write your code for that format.
+One executable: Run only one executable in the demo. You can branch inside it to run more than one model, as long as it doesn't get too heavy.
+5. Grading criteria
+Grading looks at all of the following together:
+
+Model performance
+How reasonable your criteria are for judging success or failure, in both Real and Sim settings
+How well those criteria explain your model's behavior
+How appropriate and consistent your scoring is
+6. Academic integrity
+If we find a suspicious case (e.g., cheating or copying from AI), the team may be asked to attend an additional interview after Dec 16.

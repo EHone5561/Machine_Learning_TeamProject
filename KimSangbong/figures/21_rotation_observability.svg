@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="567.11952pt" height="343.91952pt" viewBox="0 0 567.11952 343.91952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 343.91952 
+L 567.11952 343.91952 
+L 567.11952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 185.304688 290.458582 
+L 554.15952 290.458582 
+L 554.15952 57.320089 
+L 185.304688 57.320089 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="185.304688" y="308.316004" transform="rotate(-0 185.304688 308.316004)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="262.149444" y="308.316004" transform="rotate(-0 262.149444 308.316004)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="338.994201" y="308.316004" transform="rotate(-0 338.994201 308.316004)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="415.838958" y="308.316004" transform="rotate(-0 415.838958 308.316004)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="492.683715" y="308.316004" transform="rotate(-0 492.683715 308.316004)">40</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243448" x="369.732104" y="328.076707" transform="rotate(-0 369.732104 328.076707)">Episodes</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="175.804688" y="94.406338" transform="rotate(-0 175.804688 94.406338)">All Sim episodes</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="175.804688" y="150.181097" transform="rotate(-0 175.804688 150.181097)">Informative ordinal intervals</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="175.804688" y="205.955856" transform="rotate(-0 175.804688 205.955856)">Exact ordinal categories</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="175.804688" y="261.730615" transform="rotate(-0 175.804688 261.730615)">Eligible projected-angle steps</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 185.304688 67.917294 
+L 515.737142 67.917294 
+L 515.737142 112.537101 
+L 185.304688 112.537101 
+z
+" clip-path="url(#pab79675e3b)" style="fill: #af641e; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 185.304688 123.692053 
+L 454.261336 123.692053 
+L 454.261336 168.31186 
+L 185.304688 168.31186 
+z
+" clip-path="url(#pab79675e3b)" style="fill: #af641e; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 185.304688 179.466812 
+L 331.309725 179.466812 
+L 331.309725 224.086619 
+L 185.304688 224.086619 
+z
+" clip-path="url(#pab79675e3b)" style="fill: #af641e; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 185.304688 235.241571 
+L 254.464969 235.241571 
+L 254.464969 279.861378 
+L 185.304688 279.861378 
+z
+" clip-path="url(#pab79675e3b)" style="fill: #af641e; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 185.304688 290.458582 
+L 185.304688 57.320089 
+" style="fill: none; stroke: #e2e7ec; stroke-width: 1.25; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 185.304688 290.458582 
+L 554.15952 290.458582 
+" style="fill: none; stroke: #e2e7ec; stroke-width: 1.25; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243448" x="520.737142" y="93.084619" transform="rotate(-0 520.737142 93.084619)">43</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243448" x="459.261336" y="148.859378" transform="rotate(-0 459.261336 148.859378)">35</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243448" x="336.309725" y="204.634137" transform="rotate(-0 336.309725 204.634137)">19</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243448" x="259.464969" y="260.408896" transform="rotate(-0 259.464969 260.408896)">9</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243448" x="185.304688" y="44.320089" transform="rotate(-0 185.304688 44.320089)">Sim video measurement coverage · 43 development episodes</text>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243448" x="19.80936" y="25.877344" transform="rotate(-0 19.80936 25.877344)">Post-release rotation is sparsely observed</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pab79675e3b">
+   <rect x="185.304688" y="57.320089" width="368.854832" height="233.138493"/>
+  </clipPath>
+ </defs>
+</svg>

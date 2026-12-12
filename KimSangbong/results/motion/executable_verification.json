@@ -1,0 +1,131 @@
+{
+  "classifier_native_exact": {
+    "n": 91,
+    "max_absolute_delta": {
+      "p_success": 0.0,
+      "decision_score": 0.0,
+      "p_sim": 0.0,
+      "p_success_real_expert": 0.0,
+      "p_success_sim_expert": 0.0,
+      "sim_probability_source_prior": 0.0
+    },
+    "changed_categorical": 0
+  },
+  "classifier_reflected_exact": {
+    "n": 91,
+    "max_absolute_delta": {
+      "p_success": 0.0,
+      "decision_score": 0.0,
+      "p_sim": 0.0,
+      "p_success_real_expert": 0.0,
+      "p_success_sim_expert": 0.0,
+      "sim_probability_source_prior": 0.0
+    },
+    "changed_categorical": 0
+  },
+  "second_schema": {
+    "n": 91,
+    "max_absolute_delta": {
+      "p_success": 9.992007221626409e-16,
+      "decision_score": 1.0547118733938987e-15,
+      "p_sim": 1.8762769116165146e-14,
+      "p_success_real_expert": 0.0,
+      "p_success_sim_expert": 2.1094237467877974e-15,
+      "sim_probability_source_prior": 2.1094237467877974e-15,
+      "quality_score": 2.0250467969162855e-13,
+      "cluster_distance": 1.3322676295501878e-14,
+      "cluster_distance_margin": 1.3766765505351941e-14
+    },
+    "changed_categorical": 0
+  },
+  "renamed_native": {
+    "n": 91,
+    "max_absolute_delta": {
+      "p_success": 0.0,
+      "decision_score": 0.0,
+      "p_sim": 0.0,
+      "p_success_real_expert": 0.0,
+      "p_success_sim_expert": 0.0,
+      "sim_probability_source_prior": 0.0,
+      "quality_score": 0.0,
+      "cluster_distance": 0.0,
+      "cluster_distance_margin": 0.0
+    },
+    "changed_categorical": 0
+  },
+  "arm_reflection_motion": {
+    "n": 91,
+    "max_absolute_delta": {
+      "quality_score": 0.0,
+      "cluster_distance": 0.0,
+      "cluster_distance_margin": 0.0
+    },
+    "changed_categorical": 0
+  },
+  "arm_reflection_classifier_existing_delta": {
+    "p_success": 0.00931984723806506,
+    "decision_score": 0.009319847238064949,
+    "p_sim": 0.0,
+    "p_success_real_expert": 0.3828317607236674,
+    "p_success_sim_expert": 0.0,
+    "sim_probability_source_prior": 0.0
+  },
+  "archived_scores": {
+    "n": 91,
+    "max_absolute_delta": {
+      "p_success": 9.992007221626409e-16,
+      "decision_score": 1.0547118733938987e-15,
+      "p_sim": 1.8762769116165146e-14,
+      "p_success_real_expert": 0.0,
+      "p_success_sim_expert": 2.1094237467877974e-15,
+      "sim_probability_source_prior": 2.1094237467877974e-15
+    },
+    "changed_categorical": 0
+  },
+  "reference_assignments": {
+    "n": 91,
+    "max_absolute_delta": {
+      "quality_score": 2.0250467969162855e-13,
+      "cluster_distance": 1.3322676295501878e-14,
+      "cluster_distance_margin": 1.3211653993039363e-14
+    },
+    "changed_categorical": 0
+  },
+  "single_episode": {
+    "n": 1,
+    "max_absolute_delta": {
+      "p_success": 0.0,
+      "decision_score": 0.0,
+      "p_sim": 0.0,
+      "p_success_real_expert": 0.0,
+      "p_success_sim_expert": 9.8879238130678e-17,
+      "sim_probability_source_prior": 9.8879238130678e-17,
+      "quality_score": 0.0,
+      "cluster_distance": 0.0,
+      "cluster_distance_margin": 0.0
+    },
+    "changed_categorical": 0
+  },
+  "mixed_subset_reordered": {
+    "n": 4,
+    "max_absolute_delta": {
+      "p_success": 0.0,
+      "decision_score": 0.0,
+      "p_sim": 0.0,
+      "p_success_real_expert": 0.0,
+      "p_success_sim_expert": 0.0,
+      "sim_probability_source_prior": 0.0,
+      "quality_score": 0.0,
+      "cluster_distance": 0.0,
+      "cluster_distance_margin": 0.0
+    },
+    "changed_categorical": 0
+  },
+  "explicit_output_ok": true,
+  "invalid_batch_preserved_output": true,
+  "standalone_copy": true,
+  "binary_sha256": "bd176c0a604271dc5a6e0d3c5bbe08be4ef9f1bd35dfe306d6e39182d90cae5d",
+  "binary_bytes": 71226378,
+  "rollback_sha256": "82622ffca8e7c95337fbab1ff30d3e1c69b07f3f31c030040cb16ee961fb6628",
+  "reference_sha256": "fcf85e1218dbdae7477ac352f657ac2267eba829136a922046527d0cad4c4a1e"
+}

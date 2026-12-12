@@ -1,0 +1,63 @@
+{
+  "source": "2026-12-11 revision",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "fresh_kernel_execution": [
+    "03 conversion with course ZIPs",
+    "01 synthetic",
+    "02 archived evidence",
+    "01 converted ZIP 91 episodes"
+  ],
+  "source_counts": {
+    "native": 48,
+    "second": 43
+  },
+  "rows": 24579,
+  "columns": 57,
+  "native_vs_converted": {
+    "n": 91,
+    "categorical_mismatches": 0,
+    "max_abs_delta": {
+      "p_success": 1.1102230246251565e-16,
+      "decision_score": 1.1102230246251565e-16,
+      "p_sim": 1.1102230246251565e-16,
+      "p_success_real_expert": 1.1102230246251565e-16,
+      "p_success_sim_expert": 1.1102230246251565e-16,
+      "sim_probability_source_prior": 1.1102230246251565e-16,
+      "quality_score": 7.105427357601002e-15,
+      "cluster_distance": 2.220446049250313e-16,
+      "cluster_distance_margin": 8.326672684688674e-17
+    }
+  },
+  "native_vs_archived_executable_outputs": {
+    "n": 91,
+    "categorical_mismatches": 0,
+    "max_abs_delta": {
+      "p_success": 1.887379141862766e-15,
+      "decision_score": 1.887379141862766e-15,
+      "p_sim": 1.8762769116165146e-14,
+      "p_success_real_expert": 1.887379141862766e-15,
+      "p_success_sim_expert": 2.220446049250313e-15,
+      "sim_probability_source_prior": 2.220446049250313e-15,
+      "quality_score": 2.0250467969162855e-13,
+      "cluster_distance": 1.3322676295501878e-14,
+      "cluster_distance_margin": 1.3766765505351941e-14
+    }
+  },
+  "frozen_model_hashes": {
+    "centered_sim.json": "ae49b137d1925871348c1d224a9fb8ccebfed27fdd8916fe06a32003578e790c",
+    "demo_model.joblib": "51ac8b00e040832f7f67bdd2bdde4490ce8169f6f2739ee4595d4780028e659c",
+    "motion_reference.json": "fcf85e1218dbdae7477ac352f657ac2267eba829136a922046527d0cad4c4a1e"
+  },
+  "windows_executable_sha256": "bd176c0a604271dc5a6e0d3c5bbe08be4ef9f1bd35dfe306d6e39182d90cae5d",
+  "limitations": [
+    "Windows EXE not rerun in this Linux environment.",
+    "Saved sklearn 1.9.1 checkpoint loaded using sklearn 1.8.0 here with version warning; use original lock for deployment.",
+    "Original 91 recordings are development data, not held-out prospective test.",
+    "Inspection displays archived evidence, no new fit."
+  ]
+}

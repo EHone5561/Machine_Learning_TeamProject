@@ -1,0 +1,8 @@
+{
+  "elapsed": 6.50488550099999,
+  "baseline_archive_max_abs_delta": 3.3881231153998215e-11,
+  "baseline_archive_mean_abs_delta": 6.5931811292603455e-12,
+  "baseline_archive_class_agreement": 182,
+  "baseline_archive_n": 182,
+  "scope": "paired refit of Guarded calibration and both Sim experts, four outer splits, development only"
+}

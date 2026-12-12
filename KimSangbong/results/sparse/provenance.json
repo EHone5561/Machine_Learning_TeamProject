@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "26_2_machinelearning_1st_data.zip": "ce6ae7eb42cb1994291e820883c7ff4447a7b6f7b0c316f63847268532415c8f",
+    "26_2_machinelearning_2nd_data.zip": "30129df4b9185c5572e00839710db6530edad5929970125e6a3e45ed0a74973f",
+    "ALICE-M1-CROSS-DOMAIN-20261209-v1-evidence.zip": "06043f308235bdc010fff22ad93a5ae842446efe24163093839f8fed758d97ca",
+    "ALICE-M1-Final-Notebooks-20261211.zip": "2b834578d3d41ec2b72a52770911508339409649bca5f7e53f1f3070bfcbbdcb"
+  },
+  "baseline_max_abs_delta": 1.2378986724570495e-14,
+  "cached_feature_max_abs_delta": 9.992007221626409e-16,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "scikit_learn": "1.8.0",
+  "scope": "Sim expert only; original frozen model not changed"
+}

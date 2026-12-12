@@ -1,0 +1,31 @@
+{
+  "version": "M1-COORDINATION10-CLUSTER3-20261212-v1",
+  "notebooks_executed": [
+    "01_Pipeline.ipynb",
+    "02_Inspection.ipynb"
+  ],
+  "episodes": 91,
+  "real": 48,
+  "sim": 43,
+  "sim_cluster_counts": {
+    "S1": 23,
+    "S2": 20
+  },
+  "sim_audit_assignment_match": 43,
+  "sim_cluster_id_changes": 5,
+  "all_real_rows_identical": true,
+  "all_noncluster_columns_identical": true,
+  "cli_notebook_exact_match": true,
+  "unchanged_files": [
+    "03_Dataset_Conversion.ipynb",
+    "uv.lock",
+    "pyproject.toml",
+    "models/demo_model.joblib",
+    "models/centered_sim.json",
+    "models/coordination10_sim.json",
+    "src/motion.py",
+    "data/mixed_second_schema.zip"
+  ],
+  "windows_exe_verified": false,
+  "environment": "Linux Python 3.13.5 / scikit-learn 1.8.0 (original lock unchanged)"
+}
