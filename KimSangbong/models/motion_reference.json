@@ -1,97 +1,99 @@
 {
   "real": {
-    "method": "gmm_diag",
+    "method": "shared_kmeans_domain_standardized",
     "columns": [
-      "transport",
-      "roughness",
-      "release_travel"
+      "coordination",
+      "roughness"
     ],
     "weight": [
-      1.0,
       1.0,
       1.0
     ],
     "mean": [
-      0.3282360927983315,
-      0.7810190090522385,
-      0.23103049116651297
+      0.4018153766088222,
+      0.7810190090522385
     ],
     "scale": [
-      0.04443355916386444,
-      0.0730440248675709,
-      0.07361444164251288
+      0.0467570367425088,
+      0.07304402486757092
     ],
     "ids": [
-      "R1",
-      "R2"
+      "C1",
+      "C2",
+      "C3"
     ],
     "labels": [
-      "Less direct transport, more irregular motion",
-      "More direct transport, greater near-opening travel"
+      "Distributed smooth motion",
+      "Coordinated smooth motion",
+      "Irregular motion"
     ],
     "centroids": [
       [
-        -0.6201276240624707,
-        0.9415223260407856,
-        -0.8061457456211171
+        -1.101461182557678,
+        -0.45048281004093926
       ],
       [
-        0.3720765744374808,
-        -0.5649133956244721,
-        0.4836874473726702
+        0.6679351198237422,
+        -0.2867021228716295
+      ],
+      [
+        -0.0345023450063025,
+        1.6305324035070543
       ]
     ],
     "distance95": [
-      2.2499853275795556,
-      2.2391274861951453
+      1.42353757065868,
+      1.4456942271423228,
+      1.9312939392608883
     ],
     "var_transition": null
   },
   "sim": {
-    "method": "kmeans",
+    "method": "shared_kmeans_domain_standardized",
     "columns": [
       "coordination",
-      "path_length",
-      "tracking"
+      "roughness"
     ],
     "weight": [
-      1.0,
       1.0,
       1.0
     ],
     "mean": [
       0.7185878309781707,
-      3.563364907290207,
-      0.21638700351395102
+      0.4731762801581633
     ],
     "scale": [
       0.08892371711929972,
-      0.8569634199132169,
-      0.03023479623059804
+      0.08441571745865041
     ],
     "ids": [
-      "S1",
-      "S2"
+      "C1",
+      "C2",
+      "C3"
     ],
     "labels": [
-      "Shorter paths, less concentrated coordination, lower command agreement",
-      "Longer paths, more concentrated coordination, higher command agreement"
+      "Distributed smooth motion",
+      "Coordinated smooth motion",
+      "Irregular motion"
     ],
     "centroids": [
       [
-        -0.43369407341150146,
-        -0.6254425624620442,
-        -0.7545362036881487
+        -1.101461182557678,
+        -0.45048281004093926
       ],
       [
-        0.4987481844232288,
-        0.7192589468313528,
-        0.8677166342413724
+        0.6679351198237422,
+        -0.2867021228716295
+      ],
+      [
+        -0.0345023450063025,
+        1.6305324035070543
       ]
     ],
     "distance95": [
-      1.846040528560186,
-      2.356158951991671
+      1.42353757065868,
+      1.4456942271423228,
+      1.9312939392608883
     ],
     "var_transition": null
   }

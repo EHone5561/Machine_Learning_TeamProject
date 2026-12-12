@@ -2,3 +2,9 @@
 __pycache__/
 .ipynb_checkpoints/
 results/runs/
+data/
+26_2_machinelearning_*
+*.exe
+build/
+dist/
+*.spec

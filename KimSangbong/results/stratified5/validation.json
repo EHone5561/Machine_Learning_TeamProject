@@ -1,0 +1,7 @@
+{
+  "seed": 20261212,
+  "n_splits": 5,
+  "strata": "domain x outcome",
+  "scope": "development-only stratified random episode CV; no acquisition-block separation; fitted within each outer training fold",
+  "elapsed": 7.173540250999963
+}

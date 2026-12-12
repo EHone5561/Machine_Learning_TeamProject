@@ -1,0 +1,29 @@
+{
+  "version": "M1-COORDINATION10-SHARED2D-20261212",
+  "episodes": 91,
+  "output_columns": 23,
+  "cluster_sizes": {
+    "C1": 28,
+    "C2": 47,
+    "C3": 16
+  },
+  "matches_audit": 91,
+  "non_cluster_columns_matching_v3": 17,
+  "max_decision_score_difference": 0.0,
+  "notebook_cli_exact_match": true,
+  "notebooks_executed": [
+    "01_Pipeline",
+    "02_Inspection",
+    "03_Dataset_Conversion"
+  ],
+  "conversion_members_byte_identical": 91,
+  "clustering_audit_candidates_reproduced": 8,
+  "scope": "Development data; classification CV results carried forward from prior evaluation, not rerun. Windows locked environment / EXE not tested in this run.",
+  "environment": {
+    "python": "3.13.5",
+    "scikit_learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  }
+}

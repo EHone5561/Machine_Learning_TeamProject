@@ -18,12 +18,12 @@ from mixed_demo.telemetry import read_csv
 from motion import add_var, assign, describe
 
 MODEL_DIR = (Path(sys._MEIPASS) if getattr(sys, "frozen", False) else Path(__file__).resolve().parents[1]) / "models"
-MODEL_VERSION = "M1-COORDINATION10-CLUSTER3-20261212-v1"
+MODEL_VERSION = "M1-COORDINATION10-SHARED2D-20261212"
 MODEL_HASHES = {
     "coordination10_sim.json": "62374ae29a3b69a0882305177320f9cf9cafe2d69edc1fd0b3ce226e63a6ee9e",
     "demo_model.joblib": "51ac8b00e040832f7f67bdd2bdde4490ce8169f6f2739ee4595d4780028e659c",
-    "centered_sim.json": "ae49b137d1925871348c1d224a9fb8ccEBFED27fdd8916fe06a32003578e790c".lower(),
-    "motion_reference.json": "86c14adf9fa7b71c07452ef7cf3d3529e3c92a803de5d63d30dffcbefd4b389d",
+    "centered_sim.json": "634deb1e7e1bd2611b893a3d1954371e41b2ab7f0b4d3ba17157588aca14d0eb",
+    "motion_reference.json": "af3a6fc0683c24700eb05c34d11f4aec82a5e590ba51244706d4dbdb6fdb8c07",
 }
 
 

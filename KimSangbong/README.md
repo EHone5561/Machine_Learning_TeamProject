@@ -1,31 +1,52 @@
-# ALICE-M1 Coordination10 + Cluster3 — v3
+# ALICE M1
 
-최종: Sim 분류 10개, Sim 군집 3개(coordination/path_length/tracking), Real 및 품질 그대로. 아래 기존 검증은 v2 역사 기록이다. 새 검증은 `results/cluster3/runtime_validation.json`. **전체 ZIP을 새 폴더에 압축 해제**하고 `uv sync --locked --python 3.14` 후 `uv run --locked --offline jupyter lab`. 데이터·환경 설정 포함. 기존 EXE 대신 새 CLI 사용. `results/motion`과 기존 군집 Figure는 6-feature 역사적 결과, 현행 군집 근거는 `results/cluster3` 및 `figures/cluster3`.
+Real/Sim 로봇 궤적의 성공·실패 분류, 운동 유형 군집화 및 품질 평가.
 
-# ALICE-M1 Coordination10 — 2026-12-12
-기존 Real/physical gate/cluster/quality를 보존하고 Sim 성공·실패 전문가만 91→10개 관절 증분 상관계수로 교체한 후보 제출본. 91개 checkpoint는 비교용으로 유지한다. 기존 Windows EXE는 이 모델과 다르므로 이 패키지에서 제외했다.
+## 실행
 
-## 실행 (Windows PowerShell)
-```
+```powershell
 uv sync --locked --python 3.14
-uv run --locked --offline jupyter lab
+uv run --locked python src/demo_cli.py data/converted/mixed_second_schema.zip --output results/runs/predictions.csv
 ```
-기존 환경을 권장한다. 새 전체 패키지에 기존 변환 데이터 폴더를 `data/ALICE-M1-converted-second-schema`로 복사하거나, 동봉한 `data/mixed_second_schema.zip`을 01의 INPUT_PATH로 사용한다. 01 Run All: 전체 혼합 데이터 추론, results/runs/predictions.csv 및 JSON 저장. 02 Run All: 핵심 Figure 11개와 수식 유도만 표시(01 실행 불필요). 두 노트북의 역할을 분리했으며 개별 Sim 판정 셀은 제거했다. 03 변환기는 변경 없음. 기존 EXE는 사용하지 말 것.
 
-## 단일 실행 진입점
+노트북: `uv run --locked jupyter lab`
+
+- `01_Pipeline.ipynb`: 혼합 데이터 추론
+- `02_Inspection.ipynb`: 방법론 및 주요 실험 결과
+- `03_Dataset_Conversion.ipynb`: 2nd dataset 형식으로 변환
+
+위 명령은 03에서 변환한 ZIP을 예시로 사용한다. 원본 데이터는 별도 제공 자료를 사용한다. 03 실행 시 두 원본 ZIP을 프로젝트 폴더에 두거나 `SOURCES`를 지정한다. 01의 `INPUT_PATH`를 실제 입력으로 설정한다.
+
+## 방법
+
+| Task | Real | Sim |
+|---|---|---|
+| Classification | E + VAR4 | Coordination10 |
+| Clustering | Coordination + Roughness (공통 K-means, K=3) | 동일 |
+| Quality | Transport efficiency | Command agreement |
+
+Physical gate로 환경을 추정한다. 군집화는 환경별 학습 통계로 표준화하고 공통 중심에 할당한다. 품질 점수는 분류·군집과 독립적이다.
+
+## 결과
+
+| Development OOF | Balanced Accuracy | AUROC |
+|---|---:|---:|
+| Acquisition-block CV | 75.73% | 0.8221 |
+| Stratified 5-fold | 76.02% | 0.8274 |
+
+![Clustering](figures/clustering.png)
+
+군집 크기 28/47/16, silhouette 0.373, subsample median ARI 0.863. 수집 블록에 따른 안정성 차이가 있으며 독립 테스트 결과는 아니다.
+
+## 재현
+
+`src/`: 실행 및 학습 구성요소. `models/`: 동결 체크포인트. `results/`: 검증 지표, OOF 예측, 군집 결과. `final_predictions.csv`는 전체 개발 자료를 적합한 동결 모델의 재실행 결과이며 OOF가 아니다. Centered91은 비교 실험 재현용이다.
+
+```powershell
+uv run --locked python audit_clustering.py
+uv run --locked python fit_clustering.py
+uv run --locked python validate_sparse.py <real.zip> <sim.zip> results/sparse/splits.csv results/runs/block_cv
+uv run --locked python run_stratified5.py <real.zip> <sim.zip> results/sparse/splits.csv results/runs/stratified5
 ```
-uv run --locked --offline python src/demo_cli.py data/mixed_second_schema.zip --output results/runs/predictions.csv
-```
-실제 폴더/ZIP/CSV로 경로를 바꾼다. Windows 단일 EXE가 반드시 필요하면 `powershell -ExecutionPolicy Bypass -File .\build_coordination10.ps1`로 새 이름으로 빌드하는 스크립트를 제공한다(인터넷 또는 PyInstaller 캐시 필요). Windows 빌드 및 실행은 이 환경에서 미검증. 새 Python CLI만 검증되었다. 기존 `ALICE-M1-Centered-Motion.exe`를 이름만 바꾸어 사용하면 안 된다.
 
-## 근거
-- `results/sparse/`: 전문가 단독 CV, paired mixed OOF, fold별 선택, 재현 코드(`run_nested.py` 및 root의 `validate_sparse.py`).
-- 전체 BA 0.7217→0.7573, Sim BA 0.6878→0.7964, Real BA 0.7381 유지. 전체 AUROC 0.8206→0.8221. 독립 평가가 아닌 개발 자료에서 모델을 선택한 결과.
-- `docs/METHODOLOGY.md` 및 기존 `figures/`, `results/` 중 sparse 이외 내용은 역사적 Centered91/Guarded 근거. 새 핵심 설명은 01·02와 `docs/COORDINATION10.md`에 있다.
-- 기존 `03_Dataset_Conversion.ipynb`, `uv.lock` 및 기존 모델 파일은 변경 없음. Linux Python 3.13.5/scikit-learn 1.8.0에서 검증; 공식 lock은 기존 Windows 3.14/1.9.1이다.
-
-## 실제 재실행 검증
-두 수정 notebook을 새 커널에서 모두 실행했다. CLI와 notebook 출력 91행×23열 완전 일치. 원본/변환 입력 판정·도메인·군집 91/91 일치, decision score 차이 0. 신규 상관계수 계산과 기존 21개 상관계수 차이 0. 기존 Real 판정 점수, gate 점수, 품질 점수 및 군집 할당은 동일. 합성 반사 입력 판정·도메인·군집 91/91 일치, decision score 최대 차이 약 0.00932(수치 불변성은 주장하지 않음). 전체 데이터에 적합한 모델의 재실행 정답 75/91(기존 80/91보다 낮음); 개발 OOF와 구별한다. `results/sparse/runtime_validation.json` 참조.
-
-## 노트북 역할 정리 검증
-기존 Coordination10 소스·모델·03·lock은 byte-identical. 수정 01/02를 새 커널에서 실행, 91×23 출력이 이전 Coordination10 결과와 정확히 일치. `results/sparse/notebook_roles_validation.json` 참조.
+원본 평가 스크립트는 개발 환경에서 실행한 기록이며, 위 lock 환경에서의 재실행 수치는 버전에 따라 다를 수 있다. Windows EXE 빌드는 `build_coordination10.ps1` (새 버전 Windows 빌드 미검증).
