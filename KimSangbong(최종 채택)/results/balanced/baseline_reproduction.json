@@ -1,0 +1,12 @@
+{
+  "block": {
+    "max_abs_delta": 8.176803678594524e-11,
+    "agreement": 182,
+    "n": 182
+  },
+  "episode": {
+    "max_abs_delta": 9.946188317400129e-11,
+    "agreement": 91,
+    "n": 91
+  }
+}

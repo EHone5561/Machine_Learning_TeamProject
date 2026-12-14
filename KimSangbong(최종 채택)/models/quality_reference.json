@@ -1,0 +1,8 @@
+{
+  "ceiling_raw_100": {
+    "real": 50,
+    "sim": 30
+  },
+  "fit_rule": "maximum raw quality among labeled successful development episodes, per true domain",
+  "note": "Empirical reference, not physical upper bound. Clip at 100; no test labels used."
+}

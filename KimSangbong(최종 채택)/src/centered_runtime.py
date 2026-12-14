@@ -42,7 +42,11 @@ def sim_probability(path, model):
     x=np.array([case[name] for name in model["columns"]])
     z=(x-np.asarray(model["mean"]))/np.asarray(model["scale"])
     raw=float(z@model["coefficient"]+model["intercept"])
-    return float(expit(raw)),float(expit(raw-logit(model["source_prior"])))
+    # FINAL CHANGE: balanced checkpoint uses the raw head, no prior adjustment.
+    p = float(expit(raw))
+    if model.get("class_weight") == "balanced":
+        return p, p
+    return p, float(expit(raw-logit(model["source_prior"])))
 
 
 def replace_sim(base, paths, model):

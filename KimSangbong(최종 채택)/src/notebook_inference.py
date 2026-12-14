@@ -47,12 +47,10 @@ class InputScan:
 
 
 OUTPUT_FIELDS = [
-    "episode_id", "domain", "predicted_outcome", "p_success", "decision_score",
-    "cluster_id", "cluster_label", "cluster_distance", "cluster_distance_margin",
-    "quality_score", "quality_score_definition", "cluster_status", "quality_status",
-    "input_csv", "prediction", "p_sim", "domain_route", "p_success_real_expert",
-    "p_success_sim_expert", "original_components", "legacy_arm_recovered",
-    "method", "sim_probability_source_prior",
+    "episode_id", "domain", "prediction", "decision_score", "quality_score",
+    "quality_raw", "quality_ceiling", "quality_status", "quality_score_definition",
+    "p_sim", "domain_route", "input_csv", "predicted_outcome",
+    "p_success_real_expert", "p_success_sim_expert", "method",
 ]
 SKIP_ERRORS = (OSError, ValueError, TypeError, KeyError, OverflowError,
                FloatingPointError, RuntimeError, BadZipFile)
@@ -169,7 +167,7 @@ def run_inference(scan):
         else:
             rows, skipped = _score(scan.episodes, models)
     results = pd.concat(rows, ignore_index=True) if rows else pd.DataFrame(columns=OUTPUT_FIELDS)
-    for column in ("quality_score", "cluster_distance", "cluster_distance_margin"):
+    for column in ("quality_score", "quality_raw", "quality_ceiling"):
         results[column] = pd.to_numeric(results[column])
     return results[OUTPUT_FIELDS], skipped, perf_counter() - started
 
